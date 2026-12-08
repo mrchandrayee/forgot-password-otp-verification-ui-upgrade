@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f7fc">
+<title>Forgot Password & OTP Verification UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="app">
+  <header class="page-heading">
+    <span class="episode">EPISODE - 3</span>
+    <h1>FORGOT PASSWORD &amp; OTP<br>VERIFICATION UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="version-section" aria-labelledby="basic-title">
+    <h2 id="basic-title">BASIC UI</h2>
+    <div class="auth-card basic-card">
+      <aside class="art-panel basic-art">
+        <div class="art-copy"><strong>Forgot Your Password?</strong><span>Don't worry, we'll help you recover your account.</span></div>
+        <div class="security-art" aria-hidden="true">
+          <div class="browser-window"><div class="browser-bar"><i></i><i></i><i></i></div><div class="browser-user">●</div><div class="browser-lines"><i></i><i></i></div></div>
+          <div class="lock"><span></span><b></b></div>
+          <div class="person person-one"><i></i><b></b><em></em></div>
+          <div class="person person-two"><i></i><b></b><em></em></div>
+          <div class="ground"></div>
+        </div>
+      </aside>
+      <div class="form-panel">
+        <form class="flow basic-flow" data-flow="basic" novalidate>
+          <section class="step step-forgot">
+            <h3>Forgot Password?</h3><p class="sub">Enter your email address to receive a reset link.</p>
+            <label class="field">Email Address<input class="email-input" type="email" placeholder="you@example.com" autocomplete="email" required></label>
+            <p class="error" aria-live="polite"></p>
+            <button class="primary-btn" type="submit">Send Reset Link</button>
+            <button class="text-btn back-login" type="button">Back to Login</button>
+          </section>
+          <section class="step step-check" hidden>
+            <div class="success-symbol"><svg viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></svg></div>
+            <h3>Check your email</h3><p class="sub">We sent a reset link to <strong class="email-destination"></strong>.</p>
+            <button class="primary-btn go-otp" type="button">Enter verification code</button>
+            <button class="text-btn back-forgot" type="button">Back</button>
+          </section>
+          <section class="step step-otp" hidden>
+            <h3>Verify Your Account</h3><p class="sub">Enter the 6-digit verification code sent to your email.</p>
+            <div class="otp-inputs" role="group" aria-label="Enter six digit verification code">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 1" autocomplete="one-time-code">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 2">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 3">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 4">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 5">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 6">
+            </div>
+            <p class="timer">Code expires in <strong class="countdown">02:00</strong></p>
+            <p class="error" aria-live="polite"></p>
+            <button class="primary-btn verify-btn" type="button">Verify &amp; Continue</button>
+            <p class="resend-line">Didn't get a code? <button class="inline-btn resend-btn" type="button" disabled>Resend Code</button></p>
+            <button class="text-btn back-forgot" type="button">Back to Login</button>
+          </section>
+          <section class="step step-verified" hidden>
+            <div class="success-symbol large"><svg viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></svg></div>
+            <h3>Account verified</h3><p class="sub">Your identity is confirmed. Continue to set a new password.</p>
+            <button class="primary-btn continue-btn" type="button">Continue</button>
+          </section>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="version-section premium-section" aria-labelledby="premium-title">
+    <h2 id="premium-title">PREMIUM UI</h2>
+    <div class="auth-card premium-card">
+      <aside class="art-panel premium-art">
+        <div class="art-copy"><strong>Forgot Your Password?</strong><span>Don't worry, we'll help you recover your account.</span></div>
+        <div class="premium-illustration" aria-hidden="true">
+          <div class="mail-float">✉</div><div class="phone"><div class="phone-top"></div><div class="phone-lock">♙<b>✓</b></div><strong>Forgot<br>Password?</strong><div class="phone-field"></div><div class="phone-field short"></div><div class="phone-action"></div></div>
+          <div class="character char-left"><i class="hair"></i><i class="face"></i><i class="body"></i><i class="leg"></i></div>
+          <div class="character char-right"><i class="hair"></i><i class="face"></i><i class="body"></i><i class="leg"></i></div>
+          <div class="floating-lock">♙</div><div class="shield">✓</div>
+        </div>
+      </aside>
+      <div class="form-panel premium-form-panel">
+        <form class="flow premium-flow" data-flow="premium" novalidate>
+          <section class="step step-forgot">
+            <h3>Forgot Password?</h3><p class="sub">Enter your email address and we'll send you a reset link.</p>
+            <label class="field">Email Address<input class="email-input" type="email" placeholder="Email Address" autocomplete="email" required></label>
+            <p class="error" aria-live="polite"></p>
+            <button class="primary-btn" type="submit"><span>Send Reset Link</span><b>→</b></button>
+            <button class="text-btn back-login" type="button">Back to Login</button>
+          </section>
+          <section class="step step-check" hidden>
+            <div class="success-symbol"><svg viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></svg></div>
+            <h3>Check your email</h3><p class="sub">We sent a reset link to <strong class="email-destination"></strong>.</p>
+            <button class="primary-btn go-otp" type="button">Enter verification code <b>→</b></button>
+            <button class="text-btn back-forgot" type="button">Back</button>
+          </section>
+          <section class="step step-otp" hidden>
+            <h3>Verify Your Account</h3><p class="sub">Enter the 6-digit verification code sent to your email.</p>
+            <div class="otp-inputs" role="group" aria-label="Enter six digit verification code">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 1" autocomplete="one-time-code">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 2">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 3">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 4">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 5">
+              <input inputmode="numeric" maxlength="1" aria-label="Digit 6">
+            </div>
+            <p class="timer">Code expires in <strong class="countdown">02:00</strong></p>
+            <p class="error" aria-live="polite"></p>
+            <button class="primary-btn verify-btn" type="button"><span>Verify &amp; Continue</span><b>→</b></button>
+            <p class="resend-line">Didn't get the code? <button class="inline-btn resend-btn" type="button" disabled>Resend Code</button></p>
+            <button class="text-btn back-forgot" type="button">Back to Login</button>
+          </section>
+          <section class="step step-verified" hidden>
+            <div class="success-symbol large"><svg viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></svg></div>
+            <h3>Account verified</h3><p class="sub">Your identity is confirmed. Continue to set a new password.</p>
+            <button class="primary-btn continue-btn" type="button"><span>Continue</span><b>→</b></button>
+          </section>
+        </form>
+      </div>
+    </div>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</main>
+<script src="js/app.js"></script>
+</body></html>
